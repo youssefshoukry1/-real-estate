@@ -1,0 +1,28 @@
+.swiper-button-prev,
+.swiper-button-next {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  top: 50% !important;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+}
+
+/* تبعدهم عن الصور */
+.swiper-button-prev {
+  left: 10px !important;
+}
+
+.swiper-button-next {
+  right: 10px !important;
+}
+
+/* تشيل العلامات الداخلية (لو ظهرت في بعض الأجهزة) */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+  font-weight: bold;
+}
