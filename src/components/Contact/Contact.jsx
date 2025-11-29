@@ -1,28 +1,52 @@
-import React from 'react'
-
 export default function Contact() {
   return (
-    <div className=' text-center p-6 py-20 lg:px-32 w0full overflow-hidden' id='Contact'>
-        <h1 className=' text-2xl sm:text-4xl font-bold mb-2 text-center'>Contact <span className=' underline underline-offset-4 decoration-1 under font-light'>With Us</span></h1>
-      <p className=' text-center text-gray-500 mb-12 max-w-80 mx-auto'>Ready to Make? Let's Build Your Future Together</p>
-      
-      <form className=' max-w-2xl mx-auto text-gray-600 pt-8'>
-        <div className=' flex flex-wrap'>
-          <div className='w-full md:2-1/2 text-left'>
-          <input className=' w-full border border-gray-300 rounded py-3 px-4 mt-2 outline-none' name='Name' type="text" placeholder='Your Name' required/>
-          </div>
+    <div
+      className="text-center p-6 py-20 lg:px-32 w-full overflow-hidden bg-white"
+      id="Contact"
+    >
+      <h1 className="text-2xl sm:text-4xl font-bold mb-2 text-center">
+        Contact
+        <span className="underline underline-offset-4 decoration-1 font-light ml-2">
+          With Us
+        </span>
+      </h1>
 
-                    <div className='w-full md:2-1/2 text-left md:pl-4'>
-          <input className=' w-full border border-gray-300 rounded py-3 px-4 mt-2' name='Email' type="email" placeholder='Your Email' required/>
-          </div>
+      <p className="text-center text-gray-500 mb-12 max-w-80 mx-auto">
+        Ready to Make a Move? Let's Build Your Future Together
+      </p>
 
+      <form className="max-w-2xl mx-auto text-gray-700 pt-8 space-y-6">
+        <div className="flex flex-wrap gap-4">
+          <input
+            className="w-full md:w-[48%] border border-gray-300 rounded-lg py-3 px-4 focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition"
+            name="Name"
+            type="text"
+            placeholder="Your Name"
+            required
+          />
+
+          <input
+            className="w-full md:w-[48%] border border-gray-300 rounded-lg py-3 px-4 focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition"
+            name="Email"
+            type="email"
+            placeholder="Your Email"
+            required
+          />
         </div>
-        <div>
-          
-          <textarea className=' outline-none w-full border border-gray-300 rounded py-3 px -4 mt-2 h-48 resize-none ' name="Message" placeholder='Message' required></textarea>
-        </div>
-        <button className=' border-2 py-2 px-10 w-40'>Submet</button>
+
+        <textarea
+          className="w-full border border-gray-300 rounded-lg py-3 px-4 h-48 resize-none outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition"
+          name="Message"
+          placeholder="Message"
+          required
+        ></textarea>
+
+        <button
+          className="mt-4 bg-blue-600 text-white py-2 px-10 rounded-lg shadow-md hover:bg-blue-700 transition w-40 mx-auto block"
+        >
+          Submit
+        </button>
       </form>
     </div>
-  )
+  );
 }
